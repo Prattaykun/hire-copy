@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hiring Assistant">
+  <rect width="512" height="512" rx="96" fill="#2563eb"/>
+  <path d="M120 180c0-17.7 14.3-32 32-32h56v216h-56c-17.7 0-32-14.3-32-32V180zm96-32h96c44.2 0 80 35.8 80 80v56c0 44.2-35.8 80-80 80h-96V148zm56 56v104h40c13.3 0 24-10.7 24-24v-56c0-13.3-10.7-24-24-24h-40z" fill="#fff"/>
+</svg>

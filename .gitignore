@@ -1,0 +1,13 @@
+__pycache__/
+*.log
+*.sqlite
+.env
+.agent/
+.venv/
+node_modules/
+.next/
+dist/
+build/
+.DS_Store
+coverage/
+.pytest_cache/

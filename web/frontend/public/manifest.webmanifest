@@ -1,0 +1,25 @@
+{
+  "name": "Hiring Assistant Candidate",
+  "short_name": "HiringAI",
+  "description": "Candidate portal for jobs, applications, and interview updates.",
+  "start_url": "/find-jobs",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

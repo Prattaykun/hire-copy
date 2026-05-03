@@ -1,0 +1,10 @@
+[
+    {
+        "id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "name": "Acme Corp",
+        "domain": "acme.com",
+        "industry": "Technology",
+        "employees": "1-50",
+        "linkedin_url": "https://linkedin.com/company/technova"
+    }
+]

@@ -1,0 +1,1 @@
+ Hierarchical roles: Super Admin, HR Head, HR Manager, Hiring Manager, Interviewer

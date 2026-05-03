@@ -1,0 +1,20 @@
+[
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440003",
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "title": "Senior Backend Engineer",
+        "description": "We are looking for a Python expert with FastAPI experience.",
+        "status": "Published",
+        "created_by": "b637836e-7e61-4ce0-a7fa-230652faf907",
+        "hiring_manager_id": "c61e5c91-9833-4b38-a940-722e1e0a7971"
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440004",
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "title": "Frontend Developer",
+        "description": "React and Next.js specialist needed.",
+        "status": "Draft",
+        "created_by": "b637836e-7e61-4ce0-a7fa-230652faf907",
+        "hiring_manager_id": "c61e5c91-9833-4b38-a940-722e1e0a7971"
+    }
+]

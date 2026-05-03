@@ -1,0 +1,26 @@
+[
+    {
+        "id": "d0494451-9549-43c7-8c34-825555555551",
+        "name": "Engineering",
+        "memberCount": 12,
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "managerId": "b637836e-7e61-4ce0-a7fa-230652faf907",
+        "parent_department_id": null
+    },
+    {
+        "id": "d0494451-9549-43c7-8c34-825555555552",
+        "name": "Product",
+        "memberCount": 5,
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "managerId": "c61e5c91-9833-4b38-a940-722e1e0a7971",
+        "parent_department_id": null
+    },
+    {
+        "id": "d0494451-9549-43c7-8c34-825555555553",
+        "name": "HR",
+        "memberCount": 3,
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "managerId": "e9093021-e610-43e9-a4fc-a7151348a18b",
+        "parent_department_id": null
+    }
+]

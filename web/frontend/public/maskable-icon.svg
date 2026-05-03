@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hiring Assistant">
+  <rect width="512" height="512" rx="160" fill="#1d4ed8"/>
+  <circle cx="256" cy="256" r="132" fill="#ffffff" opacity="0.15"/>
+  <path d="M162 188c0-14.4 11.6-26 26-26h45v188h-45c-14.4 0-26-11.6-26-26V188zm77-26h77c35.3 0 64 28.7 64 64v48c0 35.3-28.7 64-64 64h-77V162zm45 45v86h32c10.5 0 19-8.5 19-19v-48c0-10.5-8.5-19-19-19h-32z" fill="#fff"/>
+</svg>

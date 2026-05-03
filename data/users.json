@@ -1,0 +1,26 @@
+[
+    {
+        "id": "b637836e-7e61-4ce0-a7fa-230652faf907",
+        "email": "alice@technova.io",
+        "name": "Alice Johnson",
+        "role": "HR Manager",
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "is_active": true
+    },
+    {
+        "id": "c61e5c91-9833-4b38-a940-722e1e0a7971",
+        "email": "bob@technova.io",
+        "name": "Bob Smith",
+        "role": "Hiring Manager",
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "is_active": true
+    },
+    {
+        "id": "e9093021-e610-43e9-a4fc-a7151348a18b",
+        "email": "charlie@technova.io",
+        "name": "Charlie Brown",
+        "role": "Interviewer",
+        "organization_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+        "is_active": true
+    }
+]

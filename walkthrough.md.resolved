@@ -1,0 +1,21 @@
+# LangGraph Memory Migration - Supabase 🚀
+
+The LangGraph case resolution and human-handoff memory systems have been successfully migrated from Firebase Firestore to Supabase Postgres. Authentication continues to be fully managed by Firebase.
+
+## Changes Made
+1. **Supabase Database Layer**: Designed and implemented [database/supabase_db.py](file:///d:/projects/Nyaysahayak/database/supabase_db.py) to seamlessly execute all database operations that used to be powered by Firestore. This includes persisting chat history, saving user cases, creating intervention (sahayak and moderator) escalations, and registering/querying lawyer profiles. 
+2. **Schema Enhancements**: Engineered a robust Postgres schema on your Supabase project (Project ID: `gvlaunwjszelncwvdmso`). The `users` table establishes relational links using `firebase_uid`. The [chat_history](file:///d:/projects/Nyaysahayak/database/supabase_db.py#20-33) and [lawyers](file:///d:/projects/Nyaysahayak/main.py#271-279) tables have been provisioned with nullable `embedding` (`vector(1536)`) columns to immediately support future semantic search capabilities.
+3. **Agent Flow Adjustments**: Refactored the core AI agents ([sahayak_agent.py](file:///d:/projects/Nyaysahayak/agents/sahayak_agent.py), [legal_moderator.py](file:///d:/projects/Nyaysahayak/agents/legal_moderator.py), [lawyer_forwarder_agent.py](file:///d:/projects/Nyaysahayak/agents/lawyer_forwarder_agent.py)) to leverage the new Supabase integration for human handoff queues.
+4. **FastAPI Endpoints**: Swapped all database interactions in [main.py](file:///d:/projects/Nyaysahayak/main.py) routing (except authentication lookups) to utilize Supabase instead of Firestore.
+5. **Requirements**: Included the official `supabase` python SDK in requirements and validated local environment [.env](file:///d:/projects/Nyaysahayak/.env) mapping.
+
+## Verification
+- **Automated Flow Test**: Executed the [scripts/test_flow.py](file:///d:/projects/Nyaysahayak/scripts/test_flow.py) simulation which comprehensively tested the LangGraph flow representing standard use cases, Legal Moderator escalation cases, and Physical Nyay Guide (Sahayak) interactions. 
+- **Validation**:
+  - The test successfully executed through the agent nodes without runtime errors.
+  - Test accounts were successfully written to the local Supabase queue without throwing foreign-key constraint violations.
+  - Agents successfully resolved queries.
+
+## Next Steps for You
+- Start the server (`npm run dev` and `uvicorn main:app --reload`) and perform a visual verification by creating a new chat and viewing it in the dashboard.
+- Update your deployment environment variables (e.g. on Vercel or your hosting provider) to include `SUPABASE_URL` and `SUPABASE_ANON_KEY`, since the application now depends on these to persist chats and interventions. 
